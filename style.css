@@ -42,7 +42,7 @@ body {
 }
 
 .nav-brand {
-    font-size: 1.2rem;
+    font-size: 1.9rem;
     font-weight: 600;
     color: #2c3e50;
 }
@@ -307,7 +307,7 @@ body {
         background-color: #ffffff;
         flex-direction: column;
         gap: 0;
-        padding: 20px;
+        padding: 0;
         box-shadow: 0 5px 10px rgba(0,0,0,0.1);
         max-height: 0;
         overflow: hidden;
@@ -316,6 +316,7 @@ body {
 
     .nav-menu.active {
         max-height: 500px;
+        padding: 20px;
     }
 
     .nav-menu li {
